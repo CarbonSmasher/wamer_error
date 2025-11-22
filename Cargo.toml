@@ -1,0 +1,12 @@
+[package]
+name = "wasmer_error"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+wasmer = { version = "6.1.0", default-features = false, features = [
+	"sys",
+	"wamr",
+] }
+wasmer-compiler-singlepass = "6.1.0"
